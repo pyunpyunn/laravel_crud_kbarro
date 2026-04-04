@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('content')
 
@@ -6,11 +6,11 @@
 <div class="row justify-content-center mt-3">
 <div class="col-md-8">
 
-@session('success')
+@if (session('success'))
 <div class="alert alert-success" role="alert">
-{{ $value }}
+{{ session('success') }}
 </div> 
-@endsession
+@endif
 
 <div class="card">
 <div class="card-header">
@@ -51,7 +51,7 @@
  
 
 <div class="mb-3 row">
-<label for="quantity" class="col-md-4 col- form-label text-md-end text-start">Quantity</label>
+<label for="quantity" class="col-md-4 col-form-label text-md-end text-start">Quantity</label>
 <div class="col-md-6">
 <input type="number" class="form-control @error('quantity') is-invalid @enderror" id="quantity" name="quantity" value="{{ $product->quantity }}">
 @error('quantity')
@@ -74,7 +74,7 @@
 </div>
 
 <div class="mb-3 row">
-<label for="description" class="col-md-4 col- form-label text-md-end text-start">Description</label>
+<label for="description" class="col-md-4 col-form-label text-md-end text-start">Description</label>
 <div class="col-md-6">
 <textarea class="form-control @error('description') is-invalid @enderror" id="description" name="description">{{ $product->description }}</textarea>
 @error('description')
@@ -85,7 +85,9 @@
 </div>
 
 <div class="mb-3 row">
-<input type="submit" class="col-md-3 offset- md-5 btn btn-primary" value="Update">
+<div class="col-md-6 offset-md-4">
+    <input type="submit" class="btn btn-primary" value="Update">
+</div>
 </div>
 </form>
 </div>

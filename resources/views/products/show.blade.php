@@ -1,4 +1,4 @@
-@extends('layouts.app') 
+﻿@extends('layouts.app') 
 @section('content')
 
 <div class="row justify-content-center mt-3">
@@ -14,7 +14,7 @@
 <div class="card-body">
 
 <div class="row">
-<label for="code" class="col-md-4 col-form- label text-md-end text-start"><strong>Code:</strong></label>
+<label class="col-md-4 col-form-label text-md-end text-start"><strong>Code:</strong></label>
 
 <div class="col-md-6" style="line-height: 35px;">
 
@@ -24,7 +24,7 @@
  
 
 <div class="row">
-<label for="name" class="col-md-4 col-form- label text-md-end text-start"><strong>Name:</strong></label>
+<label class="col-md-4 col-form-label text-md-end text-start"><strong>Name:</strong></label>
 <div class="col-md-6" style="line-height: 35px;">
  
 {{ $product->name }}
@@ -33,7 +33,7 @@
  
 
 <div class="row">
-<label for="quantity" class="col-md-4 col- form-label text-md-end text-start"><strong>Quantity:</strong></label>
+<label class="col-md-4 col-form-label text-md-end text-start"><strong>Quantity:</strong></label>
 <div class="col-md-6" style="line-height: 35px;">
  
 {{ $product->quantity }}
@@ -42,7 +42,7 @@
  
 
 <div class="row">
-<label for="price" class="col-md-4 col-form- label text-md-end text-start"><strong>Price:</strong></label>
+<label class="col-md-4 col-form-label text-md-end text-start"><strong>Price:</strong></label>
 <div class="col-md-6" style="line-height: 35px;">
  
 
@@ -52,7 +52,7 @@
  
 
 <div class="row">
-<label for="description" class="col-md-4 col- form-label text-md-end text- start"><strong>Description:</strong></label>
+<label class="col-md-4 col-form-label text-md-end text-start"><strong>Description:</strong></label>
 <div class="col-md-6" style="line-height: 35px;">
  
 
